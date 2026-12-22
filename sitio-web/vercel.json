@@ -1,0 +1,4 @@
+{
+  "rewrites": [{ "source": "/p/:id", "destination": "/api/producto?id=:id" }],
+  "headers": [{ "source": "/editor(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }, { "key": "X-Frame-Options", "value": "DENY" }] }]
+}

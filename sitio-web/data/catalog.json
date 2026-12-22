@@ -1,0 +1,3754 @@
+{
+ "version": 1,
+ "settings": {
+  "whatsapp": "59167370803"
+ },
+ "brands": [
+  {
+   "id": "itenez",
+   "name": "Iténez",
+   "fullName": "Iténez Productos Orientales",
+   "tagline": "Cuidado natural para toda la familia",
+   "icon": "leaf",
+   "color": "#3f6b4a",
+   "logo": "/logo-itenez.png",
+   "cover": "https://img.magnific.com/foto-gratis/ingredientes-cosmetica_23-2148574936.jpg?semt=ais_hybrid&w=740&q=80",
+   "categories": [
+    {
+     "name": "Hidrolatos",
+     "image": "https://static.vecteezy.com/system/resources/thumbnails/074/380/648/small/cosmetic-skincare-bottle-with-hydrating-liquid-in-water-ripples-photo.jpg"
+    },
+    {
+     "name": "Tinturas Naturales",
+     "image": "https://images.unsplash.com/photo-1781344116880-029945a42b75?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+     "name": "Aceites Esenciales",
+     "image": "https://images.unsplash.com/photo-1671493235081-5842463637cd?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+     "name": "IVI SY",
+     "image": "https://images.unsplash.com/photo-1546552768-9e3a94b38a59?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+     "name": "Oleatos y Macerados",
+     "image": "https://images.unsplash.com/photo-1617854307432-13950e24ba07?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+     "name": "Aceites Prensados en Frío",
+     "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+     "name": "Sentido Natural",
+     "image": "https://images.unsplash.com/photo-1785581778868-79100f7fe56c?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+     "name": "Vinagres",
+     "image": "https://images.unsplash.com/photo-1628268909461-ec1eec52a74e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+     "name": "Harinas",
+     "image": "https://images.unsplash.com/photo-1714842981153-ffeaf74e7a1a?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+     "name": "Sales y Otros",
+     "image": "https://images.unsplash.com/photo-1770546597760-cc946141a1e2?auto=format&fit=crop&w=800&q=80"
+    }
+   ]
+  },
+  {
+   "id": "natumis",
+   "name": "Natumis",
+   "fullName": "Natumis",
+   "tagline": "Jabones y velas artesanales",
+   "icon": "sprout",
+   "color": "#1f8a55",
+   "logo": "/logo-natumis.png",
+   "cover": "https://media.istockphoto.com/id/2166086288/es/foto/pastillas-de-jab%C3%B3n-artesanal-natural.jpg?s=612x612&w=0&k=20&c=HRu4YEte0IUue0N2GrW1jADLqSPV7619NsS0IAjLWvo=",
+   "categories": [
+    {
+     "name": "Jabones",
+     "image": "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+     "name": "Velas",
+     "image": "https://images.unsplash.com/photo-1603905179139-db12ab535ca9?auto=format&fit=crop&w=800&q=80"
+    }
+   ]
+  },
+  {
+   "id": "gimnasio",
+   "name": "Gimnasio",
+   "fullName": "Gimnasio",
+   "tagline": "Muy pronto en tu catálogo",
+   "icon": "dumbbell",
+   "color": "#c9532f",
+   "logo": "",
+   "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtdtlTrV2xqV24fMKWmJyjlD7QsBg2Dbxepc94-ZAxecTWBu9nkJSRVzs&s=10",
+   "categories": []
+  },
+  {
+   "id": "ropa",
+   "name": "Ropa",
+   "fullName": "Ropa",
+   "tagline": "Muy pronto en tu catálogo",
+   "icon": "shirt",
+   "color": "#3f57c9",
+   "logo": "",
+   "cover": "https://media.istockphoto.com/id/901863672/es/foto/tienda-de-ropa-interior.jpg?s=612x612&w=0&k=20&c=Bzq-DEsmVBjVWf-jQfuUAmaKFVSd78UIEtVXgi59pnc=",
+   "categories": []
+  }
+ ],
+ "slides": [
+  {
+   "image": "https://img.magnific.com/foto-gratis/retrato-belleza-moda-mujer-morena-joven-maquillaje-elegante-natural-piel-limpia-perfecta-modelo-sexy-cabello-largo-rizado-posando-estudio-sobre-fondo-rosa_158538-21346.jpg",
+   "title": "De la Amazonía a tu piel",
+   "text": "Ingredientes naturales, cosechados y transformados en Bolivia con cuidado artesanal.",
+   "ctaText": "Ver catálogo",
+   "brand": "itenez",
+   "category": "",
+   "link": ""
+  },
+  {
+   "image": "https://lh3.googleusercontent.com/d/1x44cAut-vRF3eENJn9sjFVYn20teVzkV",
+   "title": "Cuidado natural para toda la familia",
+   "text": "Jabones, cremas y aceites elaborados sin químicos agresivos.",
+   "ctaText": "Ver catálogo",
+   "brand": "itenez",
+   "category": "",
+   "link": ""
+  },
+  {
+   "image": "https://lh3.googleusercontent.com/d/1FlzKCum7JYGm14qx-aZFiXG-bitXbQMd",
+   "title": "Bienestar natural, todos los días",
+   "text": "Más de 160 productos naturales para tu piel, tu cabello y tu bienestar.",
+   "ctaText": "Ver catálogo",
+   "brand": "itenez",
+   "category": "",
+   "link": ""
+  },
+  {
+   "image": "https://img.magnific.com/foto-gratis/harina-huevos-cocinar_52683-88221.jpg?semt=ais_hybrid&w=740&q=80",
+   "title": "Harinas para ti",
+   "text": "Más de 160 productos naturales para tu piel, tu cabello y tu bienestar.",
+   "ctaText": "Ver catálogo",
+   "brand": "itenez",
+   "category": "",
+   "link": ""
+  },
+  {
+   "image": "https://static.vecteezy.com/system/resources/thumbnails/071/669/656/small/bottles-for-organic-skin-care-products-with-images-of-green-leaves-and-spa-stones-natural-cosmetics-in-eco-friendly-packaging-free-photo.JPG",
+   "title": "Tu Eliges",
+   "text": "NATUMIS",
+   "ctaText": "Ver catálogo",
+   "brand": "itenez",
+   "category": "",
+   "link": ""
+  }
+ ],
+ "products": [
+  {
+   "id": "hidrolato-aloe-vera",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Aloe Vera",
+   "description": "El hidrolato de aloe vera es un tónico facial calmante, hidratante y regenerador, ideal para pieles irritadas, sensibles o secas, gracias a sus propiedades antiinflamatorias, antibacterianas y cicatrizantes. Se usa como bruma refrescante, tónico post-afeitado o base para mascarillas caseras.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1H1gTiEJ8C-mSOnnVVKNHRqJ5SwnLc9PM"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "50 ml",
+     "price": "25Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-calendula",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Caléndula",
+   "description": "El hidrolato de caléndula es un tónico floral calmante, antiinflamatorio y regenerador, ideal para pieles sensibles, irritadas, con acné o quemadas por el sol, ayudando a equilibrar el pH, hidratar, reparar y proteger la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1H1gTiEJ8C-mSOnnVVKNHRqJ5SwnLc9PM"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "50 ml",
+     "price": "25Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-cola-de-caballo",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Cola de Caballo",
+   "description": "El hidrolato de cola de caballo es un tónico facial y capilar regenerador, reafirmante y fortalecedor, ideal para pieles maduras y grasas por su silicio y flavonoides. Fortalece cabello y uñas, reduce caída y calma irritaciones.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/15ZNJKMM4a7I19L2iZnTrWlfguuGjHYwK"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-curcuma",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Cúrcuma",
+   "description": "El hidrolato de cúrcuma es un tónico facial suave y potente, ideal para iluminar la piel opaca, unificar el tono, reducir manchas, calmar irritaciones y combatir el envejecimiento por sus propiedades antioxidantes y antiinflamatorias.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/15ZNJKMM4a7I19L2iZnTrWlfguuGjHYwK"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-eucalipto",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Eucalipto",
+   "description": "El hidrolato de eucalipto es un tónico purificante, antiséptico y refrescante, ideal para pieles grasas, acneicas o problemáticas. Calma irritaciones, refresca el cuero cabelludo y sirve como aftersun calmante.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1PkOMlUgUeLfrOLPBt29jRYM8j1Iq3268"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-geranio-rosa",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Geranio Rosa",
+   "description": "El hidrolato de geranio rosa es un tónico facial versátil y equilibrante para todo tipo de piel; regula el sebo, cierra poros, calma irritaciones e hidrata.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1PkOMlUgUeLfrOLPBt29jRYM8j1Iq3268"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-ginkgo-biloba",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Ginkgo biloba",
+   "description": "El hidrolato de Ginkgo Biloba es un potente antioxidante y antiinflamatorio natural que rejuvenece, tonifica y revitaliza piel y cabello; mejora la microcirculación y protege del fotoenvejecimiento.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1dfA78BkB0RZJvMI8CkBnJQuPZiqzlpgU"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-lavanda",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Lavanda",
+   "description": "El hidrolato de lavanda es muy versátil, ideal para calmar irritaciones, equilibrar el sebo y purificar la piel grasa o con acné. Se usa como tónico, refrescante, o en cremas, champús y lociones.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1dfA78BkB0RZJvMI8CkBnJQuPZiqzlpgU"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-mandarina",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Mandarina",
+   "description": "El hidrolato de mandarina ilumina, tonifica y revitaliza la piel; ideal para pieles mixtas/grasas, apagadas y maduras. Se usa como tónico, en mascarillas o brumas faciales.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1r4MrNz7NMcGqmGHcm-CfJQxrMw1yt3Aj"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-manzanilla",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Manzanilla",
+   "description": "El hidrolato de manzanilla tiene propiedades antibacterianas, carminativas y cicatrizantes. Indicado para pieles sensibles, irritables y que enrojecen con facilidad, con acción calmante y antialérgica.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1r4MrNz7NMcGqmGHcm-CfJQxrMw1yt3Aj"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-menta",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Menta",
+   "description": "El hidrolato de menta piperita es un excelente tónico facial. Sus propiedades astringentes ayudan a equilibrar pieles mixtas y grasas, cerrando poros y mejorando la textura.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1IqqYhoWB7n0eaY8ycrFENqKcxB9YmUwF"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-oregano",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Orégano",
+   "description": "El hidrolato de orégano es valorado por sus potentes propiedades antibacterianas y antiinflamatorias. Reduce el enrojecimiento y la irritación, y ofrece hidratación profunda.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1IqqYhoWB7n0eaY8ycrFENqKcxB9YmUwF"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-romero",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Romero",
+   "description": "El hidrolato de romero es un tónico potente para pieles grasas, mixtas y maduras, y para cueros cabelludos con problemas. Fortalece el folículo y previene la caspa.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1M9Yj7mEwlXgIMA8gcEc8Zn7NJfHcUgil"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-ruda",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Ruda",
+   "description": "El hidrolato de ruda es un tónico purificante y equilibrante para piel mixta/grasa, refrescante para rostro y cuero cabelludo, calmante post-depilación.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1M9Yj7mEwlXgIMA8gcEc8Zn7NJfHcUgil"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-salvia",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Salvia",
+   "description": "El hidrolato de salvia tiene propiedades antibacterianas, adecuado para pieles mixtas y grasas. Regula la transpiración excesiva y cuida el cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/18a9kE2nbqlum8101LzQS4KaZ56F323We"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-te-verde",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Té verde",
+   "description": "El hidrolato de té verde, rico en antioxidantes y polifenoles, protege la piel del envejecimiento prematuro, mejora su elasticidad y promueve la regeneración celular.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/18a9kE2nbqlum8101LzQS4KaZ56F323We"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "hidrolato-tomillo",
+   "brand": "itenez",
+   "category": "Hidrolatos",
+   "name": "Hidrolato de Tomillo",
+   "description": "El hidrolato de tomillo es apreciado por sus propiedades antisépticas, antibacterianas y reguladoras del sebo, eficaz para fortalecer el cabello y prevenir infecciones cutáneas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1YcLKXYptyrKQote4V4qII_k-oL21IJ9v"
+   ],
+   "variants": [
+    {
+     "label": "100 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-ajo",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura de Ajo",
+   "description": "La tintura de ajo es un extracto concentrado con potentes beneficios antioxidantes, antibacterianos y antiinflamatorios, usado para reforzar el sistema inmune y mejorar la salud cardiovascular.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1t9AIBhl2wUi-TpVkbE17fZMvVsxv4KBE"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-boldo",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura de Boldo",
+   "description": "La tintura de boldo es excelente para la salud digestiva y hepática, actuando como hepatoprotector, estimulando la bilis y aliviando indigestiones, gases y estreñimiento.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1t9AIBhl2wUi-TpVkbE17fZMvVsxv4KBE"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-menta",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura de Menta",
+   "description": "La tintura de menta tiene efectos analgésicos, antiinflamatorios, antiespasmódicos y descongestionantes. Se usa para aliviar problemas digestivos, dolores de cabeza y congestión nasal.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/13DCwPqYorv7lQBvvBbJ-saYgPW9taJuQ"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-para-nervios",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura para Nervios",
+   "description": "Hecha de albahaca, hierba luisa, menta y toronjil, esta tintura beneficia el sistema nervioso central reduciendo ansiedad, estrés e insomnio, promoviendo calma y mejor sueño.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/13DCwPqYorv7lQBvvBbJ-saYgPW9taJuQ"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-pasionaria",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura de Pasionaria",
+   "description": "La tintura de pasionaria (Passiflora) tiene propiedades sedantes y ansiolíticas, ideal para inducir sueño profundo, combatir insomnio y reducir estrés y ansiedad.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1QoEtxPQQ-oP4k9eYvCYiXzLIINqpk6R8"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-sinini",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura de Sinini",
+   "description": "La tintura de sinini se utiliza en medicina tradicional por sus propiedades antioxidantes, antiinflamatorias y cicatrizantes, para tratar hinchazones, inflamaciones cutáneas, tos y asma.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1QoEtxPQQ-oP4k9eYvCYiXzLIINqpk6R8"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-cascara-de-tipa",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura de Cascara de Tipa",
+   "description": "La tintura de cáscara de tipa se usa principalmente para irregularidades menstruales, alivio de síntomas de la menopausia y manejo de dolores musculoesqueléticos y artritis.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/11vSYU8u9eo0OivFf-zl2kugA7oK8lKce"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-tri-relajante",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura Tri Relajante",
+   "description": "Derivada de lavanda, manzanilla y melisa, esta tintura relajante tiene propiedades ansiolíticas y sedantes, ideal para aliviar ansiedad y estrés y como inductora del sueño.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/11vSYU8u9eo0OivFf-zl2kugA7oK8lKce"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-una-de-gato",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura de Cascara de Uña de gato",
+   "description": "La tintura de uña de gato es un potente antiinflamatorio e inmunomodulador, usado para fortalecer defensas, reducir dolor articular y aliviar problemas digestivos.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1J9oXEWmDoCAbWYdwCZhjoLPYh6TG2rif"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "tintura-valeriana",
+   "brand": "itenez",
+   "category": "Tinturas Naturales",
+   "name": "Tintura Valeriana",
+   "description": "La tintura de valeriana se usa como sedante natural para combatir insomnio, ansiedad, estrés y nerviosismo. También alivia dolores de cabeza, musculares y menstruales.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1J9oXEWmDoCAbWYdwCZhjoLPYh6TG2rif"
+   ],
+   "variants": [
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-arbol-de-te",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial Árbol de Té",
+   "description": "Antiséptico y antimicrobiano (antibacteriano, antiviral y antifúngico). Ayuda a combatir infecciones causadas por bacterias, virus y hongos. Cicatrizante y antiinflamatorio.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17ZJBpXv15jCekVKXMNCATPBGWy0QAe9x"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20 ml",
+     "price": "80Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "ae-citronela",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Citronela",
+   "description": "Excelente para combatir la bacteria helicobacter pylori. Se utiliza para aliviar dolores musculares y de cabeza, calmar picaduras de insectos y tratar infecciones fúngicas y bacterianas de la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17ZJBpXv15jCekVKXMNCATPBGWy0QAe9x"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-clavo-de-olor",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Clavo de Olor",
+   "description": "Analgésico para dolores dentales y musculares, antimicrobiano para combatir hongos y bacterias, y digestivo para aliviar náuseas y gases.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17ZJBpXv15jCekVKXMNCATPBGWy0QAe9x"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-eucalipto",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Eucalipto",
+   "description": "Ayuda a despejar la congestión nasal y bronquial, eficaz para tos, catarros y resfriados. Propiedades analgésicas y antiinflamatorias, y repelente natural de insectos.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17ZJBpXv15jCekVKXMNCATPBGWy0QAe9x"
+   ],
+   "variants": [
+    {
+     "label": "20 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-geranio",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Geranio",
+   "description": "Ayuda a regular la producción de sebo, excelente para pieles grasas, mixtas y con tendencia al acné. Favorece la regeneración celular y calma irritaciones.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1nq2DLqCf2MQCMk4EH-zlOJjFSHkv_t4K"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-jazmin",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Jazmín",
+   "description": "Alivio de problemas respiratorios, musculares y del síndrome premenstrual, con propiedades analgésicas y antiinflamatorias. Calmante y relajante para el estrés.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1nq2DLqCf2MQCMk4EH-zlOJjFSHkv_t4K"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-lavanda",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Lavanda",
+   "description": "Calma la ansiedad y el estrés, mejora el sueño, y trata problemas de la piel como quemaduras, cortes, acné o eczema. Propiedades antiinflamatorias y antimicrobianas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1nq2DLqCf2MQCMk4EH-zlOJjFSHkv_t4K"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-manzanilla",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Manzanilla",
+   "description": "Alivia la inflamación, el estrés, los dolores musculares y los problemas digestivos. Calma la piel irritada y promueve la relajación en aromaterapia.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1nq2DLqCf2MQCMk4EH-zlOJjFSHkv_t4K"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-menta",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Menta",
+   "description": "Alivia problemas digestivos como gases e indigestión, dolores de cabeza, y mejora la respiración en resfriados. Propiedades analgésicas y antimicrobianas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1GMjMdNeWdkj1-qxcOTO0tBlfY90XiZP-"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-nelori-flor-de-azahar",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial Nelori (Flor de Azahar)",
+   "description": "Alivia el estrés, la ansiedad y el insomnio. Ayuda con malestares digestivos, dolores musculares leves, la salud de la piel y síntomas de resfriados.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1GMjMdNeWdkj1-qxcOTO0tBlfY90XiZP-"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-oregano",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Orégano",
+   "description": "Altamente eficaz en infecciones fúngicas como candidiasis, pie de atleta y tiñas. Apoya al sistema inmunológico en infecciones digestivas y urinarias. Consultar a un profesional antes de tomarlo vía oral.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1GMjMdNeWdkj1-qxcOTO0tBlfY90XiZP-"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "50 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-romero",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Romero",
+   "description": "Propiedades antiinflamatorias, antioxidantes y antimicrobianas, alivia el dolor muscular y articular, mejora la memoria y concentración, y alivia problemas respiratorios.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1GMjMdNeWdkj1-qxcOTO0tBlfY90XiZP-"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-trementina",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Trementina",
+   "description": "Alivia problemas respiratorios como resfriados y tos. Útil para dolor muscular y articular por sus efectos antiinflamatorios y analgésicos. Mejora el ánimo en aromaterapia.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1hckWaReuIwOS1L1acfblqM-5wNd_M37n"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "30 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ae-tomillo",
+   "brand": "itenez",
+   "category": "Aceites Esenciales",
+   "name": "Aceite Esencial de Tomillo",
+   "description": "Propiedades antibacterianas, antifúngicas, antioxidantes y antiinflamatorias, usado para problemas respiratorios, digestivos y para el cuidado de la piel y el cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1hckWaReuIwOS1L1acfblqM-5wNd_M37n"
+   ],
+   "variants": [
+    {
+     "label": "10 ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20 ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-mix-control-caida",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Mix Control caída de cabello",
+   "description": "Combinación de aceites de sésamo, coco y urucú que estimulan la circulación en el cuero cabelludo, promoviendo el crecimiento capilar y reduciendo la caída del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1U8UuwMIEKqCEOYlyfAywyu24QCVHJsT6"
+   ],
+   "variants": [
+    {
+     "label": "60ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-mix-nacimiento",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Mix nacimiento de cabello",
+   "description": "Combinación de aceites de ricino, coco, linaza, romero y zapallo que estimulan el nacimiento del cabello, mejoran la circulación del cuero cabelludo y fortalecen el cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1U8UuwMIEKqCEOYlyfAywyu24QCVHJsT6"
+   ],
+   "variants": [
+    {
+     "label": "60ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-mix-manchas-arrugas",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Mix manchas y arrugas",
+   "description": "Combinación de aceites de moringa, coco, almendra, rosa mosqueta y argán que mejora manchas y arrugas proporcionando hidratación profunda y protección antioxidante.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1U8UuwMIEKqCEOYlyfAywyu24QCVHJsT6"
+   ],
+   "variants": [
+    {
+     "label": "60ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-fortalecedor-cejas-pestanas",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Fortalecedor de cejas y pestañas",
+   "description": "Hidrata los folículos para reducir la caída y la rotura, y estimula el crecimiento para lograr cejas y pestañas más largas y densas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1Ogt38v_HgMZrHe2Wf4zYxU9vSAsz4HpG"
+   ],
+   "variants": [
+    {
+     "label": "10ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-contorno-ojos",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Contorno para ojos",
+   "description": "Ofrece hidratación profunda, reducción de bolsas y ojeras, alisamiento de líneas finas y arrugas, y protección antioxidante para esta zona sensible.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1Ogt38v_HgMZrHe2Wf4zYxU9vSAsz4HpG"
+   ],
+   "variants": [
+    {
+     "label": "10ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-desodorante-arbol-de-te",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Desodorante Árbol de Té",
+   "description": "Desodorante natural de árbol de té y polvo de alumbre con beneficios antibacterianos, astringentes y de control del mal olor.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1F9Lc5M0traWbNrqWp2K2eNAZvcOWDhdR"
+   ],
+   "variants": [
+    {
+     "label": "25g - 50g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-desodorante-citronela",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Desodorante Citronela",
+   "description": "Desodorante natural de citronela y polvo de alumbre; neutraliza bacterias, calma la piel, alternativa hipoalergénica y ecológica.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1F9Lc5M0traWbNrqWp2K2eNAZvcOWDhdR"
+   ],
+   "variants": [
+    {
+     "label": "25g - 50g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-desodorante-geranio",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Desodorante Geranio",
+   "description": "Combina los beneficios antibacterianos y astringentes del alumbre con el aroma y propiedades calmantes del geranio.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1F9Lc5M0traWbNrqWp2K2eNAZvcOWDhdR"
+   ],
+   "variants": [
+    {
+     "label": "25g - 50g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-desodorante-jazmin",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Desodorante Jazmín",
+   "description": "Protección eficaz contra el olor sin químicos agresivos, permite que la piel respire, con aroma floral, ideal para piel sensible.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/171xr7nKC0ilUJg6x_d90vyhsnhcqW3H8"
+   ],
+   "variants": [
+    {
+     "label": "25g - 50g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-desodorante-menta",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Desodorante Menta",
+   "description": "Regula la sudoración sin obstruir los poros; suave e hipoalergénico. Efecto calmante y ligeramente antiséptico, con aroma limpio y estimulante.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/171xr7nKC0ilUJg6x_d90vyhsnhcqW3H8"
+   ],
+   "variants": [
+    {
+     "label": "25g - 50g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-aclarante",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón Aclarante",
+   "description": "Ayuda a reducir manchas y unificar el tono de la piel, proporcionando un efecto iluminador. Contribuye a la regeneración celular.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1w_BEobcVE5xTr6srymtSIV5AeDZlJIZu"
+   ],
+   "variants": [
+    {
+     "label": "100g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-anti-acne",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón Anti-acné",
+   "description": "Limpieza profunda de los poros, elimina el exceso de grasa y reduce impurezas y marcas de acné. Calma la inflamación y controla bacterias.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1w_BEobcVE5xTr6srymtSIV5AeDZlJIZu"
+   ],
+   "variants": [
+    {
+     "label": "100g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-anti-age",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón Anti-age",
+   "description": "Limpia profundamente la piel, la hidrata y suaviza, reduce arrugas y líneas finas. Estimula la regeneración celular y producción de colágeno.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1w_BEobcVE5xTr6srymtSIV5AeDZlJIZu"
+   ],
+   "variants": [
+    {
+     "label": "100g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-carbon-activado",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón de Carbón Activado",
+   "description": "Limpia profundamente la piel, absorbe el exceso de grasa, desobstruye los poros y ayuda a combatir el acné y las espinillas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/19EmwXcFzE-Q8MGEKALOBTTB-9ZwDKz5g"
+   ],
+   "variants": [
+    {
+     "label": "100g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-coco",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón de Coco",
+   "description": "Limpieza profunda y suave, hidratación gracias a sus ácidos grasos, y propiedades antisépticas que ayudan a prevenir infecciones cutáneas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/19EmwXcFzE-Q8MGEKALOBTTB-9ZwDKz5g"
+   ],
+   "variants": [
+    {
+     "label": "100g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-exfoliante",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón Exfoliante",
+   "description": "Limpia y elimina células muertas, mejorando la textura y el tono de la piel. Deja la piel más suave, luminosa y ayuda a prevenir acné.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/19EmwXcFzE-Q8MGEKALOBTTB-9ZwDKz5g"
+   ],
+   "variants": [
+    {
+     "label": "100g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-hidratante",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón Hidratante",
+   "description": "Limpieza suave que previene la sequedad y tirantez de la piel. No elimina los aceites naturales, dejando la piel nutrida y confortable.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1oQL4XMl3TluhU_w0ud0eLA-NlXiQ9ILn"
+   ],
+   "variants": [
+    {
+     "label": "100g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-lavanda-jazmin",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón Lavanda y Jazmín",
+   "description": "Propiedades antiinflamatorias y antioxidantes que ayudan a calmar y proteger la piel. Elimina impurezas y toxinas, dejando la piel fresca.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1oQL4XMl3TluhU_w0ud0eLA-NlXiQ9ILn"
+   ],
+   "variants": [
+    {
+     "label": "100g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-manzanilla",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón Manzanilla",
+   "description": "Limpia y elimina células muertas, mejorando la textura y el tono de la piel. Piel más suave, luminosa y oxigenada.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1oQL4XMl3TluhU_w0ud0eLA-NlXiQ9ILn"
+   ],
+   "variants": [
+    {
+     "label": "100g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "ivi-jabon-intimo-manzanilla",
+   "brand": "itenez",
+   "category": "IVI SY",
+   "name": "Jabón Íntimo de Manzanilla",
+   "description": "Ayuda a prevenir irritaciones, molestias vaginales y sequedad. Neutraliza olores y regula el pH vaginal, con extracto de manzanilla y vinagre de manzana.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/10gOfREBqQyS1SNCSKuaFA0TneNrxTPSZ"
+   ],
+   "variants": [
+    {
+     "label": "100ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-alcohol-de-cana",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Alcohol de Caña",
+   "description": "Ayuda para reumatismo, dolor de cabeza, muela, calambre, tos, bronquitis, pasado de frío, varices, pasmos y empeine.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1q_dMCTFMfsM6DL3dcjZ22gaoqWw4D13C"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-arnica",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Árnica (Oleato)",
+   "description": "Reparador de golpes y moratones, alivia el dolor muscular y actúa como antibacteriano. Beneficioso para pieles irritadas o en procesos inflamatorios musculares.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1q_dMCTFMfsM6DL3dcjZ22gaoqWw4D13C"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-cafe",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Café (Oleato)",
+   "description": "Usado en el tratamiento de celulitis, acné y eczemas. Rico en antioxidantes, vitamina E y ácidos grasos, actúa como antiedad y mejora la apariencia de ojeras.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1vkHDLClQPpRoaNsH9zJxt-a10k4BLqQO"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-calendula",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Caléndula (Oleato)",
+   "description": "Cicatrizante y antiinflamatorio, ayuda a acelerar la curación de heridas y quemaduras leves. Excelente remedio para pieles irritadas, repara grietas y nutre la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1vkHDLClQPpRoaNsH9zJxt-a10k4BLqQO"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-cebolla",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Cebolla (Oleato)",
+   "description": "Capacidad antimicrobiana, útil para tratar acné, eccema y psoriasis. Efectos depurativos, diuréticos y digestivos. Estimula el crecimiento del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1VUdFCVDavftl9l5M1ou9c-NiJm3EY7VL"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-chocolate",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Chocolate (Oleato)",
+   "description": "Rico en ácidos grasos y antioxidantes, hidratante profundo para piel y cabello. Ayuda a liberar tensión emocional y estrés, mejora el estado de ánimo.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1VUdFCVDavftl9l5M1ou9c-NiJm3EY7VL"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-consuelda",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Consuelda (Oleato)",
+   "description": "Usado tradicionalmente para tratar heridas, quemaduras y escaras, promoviendo la cicatrización. Se aplica para esguinces, contusiones y calambres.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/10eySyrFVhg7LSxw6ZkHrfp07C0Djbw9X"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-curcuma",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Cúrcuma (Oleato)",
+   "description": "Efectos antiinflamatorios, antioxidantes y antimicrobianos. Se usa tópicamente para dolores musculares y articulares y para el cuidado de la piel irritada.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/10eySyrFVhg7LSxw6ZkHrfp07C0Djbw9X"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "oleato-eucalipto",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Eucalipto (Oleato)",
+   "description": "Antiséptico, ayuda a combatir infecciones y desinfectar heridas. Antitusivo natural que alivia la tos y congestión nasal. Propiedades antiinflamatorias y analgésicas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1qd29AjZ2eAHSfKfuEEoCUGSdpcniwF2r"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-ginkgo-biloba",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Ginkgo Biloba (Oleato)",
+   "description": "Beneficia la circulación sanguínea, la salud cerebral y la piel. Mejora el flujo sanguíneo, alivia piernas cansadas y revitaliza la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1qd29AjZ2eAHSfKfuEEoCUGSdpcniwF2r"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-hamamelis",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Hamamelis (Oleato)",
+   "description": "Astringente, antiinflamatorio y cicatrizante, útil para acné, irritaciones leves, quemaduras solares y picaduras. Beneficioso para varices y hemorroides.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/129w6e12CR-9TPKimFWWKp9tJGy_UjlTB"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-jengibre",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Jengibre (Oleato)",
+   "description": "Usado para tratar problemas digestivos, aliviar náuseas y mejorar la digestión. Reduce la inflamación y alivia dolores de artritis y dolores de cabeza.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/129w6e12CR-9TPKimFWWKp9tJGy_UjlTB"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-lavanda",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Lavanda (Oleato)",
+   "description": "Favorece el sueño, reduce el estrés y la ansiedad. Analgésico, alivia dolores de cabeza, migrañas y dolores menstruales. Suaviza y redensifica la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1_RKwoYvFmW5qaqJrRHWj-TFK2TncRwry"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-manzanilla",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Manzanilla (Oleato)",
+   "description": "Propiedades antiinflamatorias y antisépticas. Calma la piel irritada, enrojecida o inflamada. Alivia cortes, moretones, heridas y dolores de cabeza.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1_RKwoYvFmW5qaqJrRHWj-TFK2TncRwry"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-menta",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Menta (Oleato)",
+   "description": "Alivia el malestar estomacal y problemas digestivos como indigestión, náuseas y gases. Descongestiona vías respiratorias y ayuda a expectorar flemas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1iTZIvFTmqfXS-MZodK-h0wvrRp_6qoQY"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-moringa",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Moringa (Oleato)",
+   "description": "Beneficios para la piel y el cabello, tratamiento de edemas, protección del hígado y apoyo en prevención y tratamiento del cáncer. Mejora la inmunidad.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1iTZIvFTmqfXS-MZodK-h0wvrRp_6qoQY"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-naranjo",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Naranjo (Oleato)",
+   "description": "Propiedades antiinflamatorias, analgésicas, antisépticas, antidepresivas, diuréticas y antioxidantes, beneficioso para la piel, circulación y estado de ánimo.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/15bCQzcHJ0E9jkl0AfgQMyRE4rXiro7EH"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-oregano",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Orégano (Oleato)",
+   "description": "Antimicrobiano natural (bactericida, fungicida y viricida), agente antiinflamatorio y antioxidante, apoyo para la salud digestiva y respiratoria.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/15bCQzcHJ0E9jkl0AfgQMyRE4rXiro7EH"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-paja-cedron",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Paja Cedrón (Oleato)",
+   "description": "Efectos antiinflamatorios, antiespasmódicos y antioxidantes. Actividad antibacteriana, ayuda a la digestión y posee efectos calmantes. Alivia dolores de cabeza.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17ow0q0PMAcx-2yGqvVOF_1M5miJasTqP"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-romero",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Romero (Oleato)",
+   "description": "Efectos antiinflamatorios y analgésicos, remedio natural para aliviar dolores. Mejora la función cerebral y la memoria, estimula el crecimiento del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17ow0q0PMAcx-2yGqvVOF_1M5miJasTqP"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-salvia",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Salvia (Oleato)",
+   "description": "Efectos relajantes, útil contra el nerviosismo, el estrés y la depresión. Propiedades antisépticas y antibacterianas, beneficiosas para la piel con acné.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1rKEkZVTNXGdr2-UqlMTE-E5vYrJXImrx"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-tomillo",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Tomillo (Oleato)",
+   "description": "Efectos antibacterianos, antivirales y antifúngicos, útil para infecciones cutáneas como acné y dermatitis. Fortalece el sistema inmunológico.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1rKEkZVTNXGdr2-UqlMTE-E5vYrJXImrx"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-urucu",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Urucú (Oleato)",
+   "description": "Rico en vitamina E y con propiedades antioxidantes. Actúa como antiséptico, ayudando a combatir infecciones y parásitos intestinales. Hidrata la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1ptxDgaWGUjCCEQyS5ovnm6_2-iBciB-N"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-valeriana",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Valeriana (Oleato)",
+   "description": "Propiedades relajantes y calmantes, mejora la calidad del sueño, alivia la ansiedad y el estrés, y reduce la tensión muscular.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1ptxDgaWGUjCCEQyS5ovnm6_2-iBciB-N"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "oleato-zanahoria",
+   "brand": "itenez",
+   "category": "Oleatos y Macerados",
+   "name": "Aceite de Zanahoria (Oleato)",
+   "description": "Beneficioso para la piel (regeneradora, antioxidante, reparadora, hidratante) y el cabello (fortalecedor y nutritivo), por su alto contenido de betacaroteno.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1maZo-vXcKgUufiNnKzQhhEGW2L2tgjEr"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-almendra-amazonica",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Almendra Amazónica",
+   "description": "Excelente hidratante, nutritivo y calmante para la piel, gran fortalecedor capilar y de pestañas. Alivia irritación, dermatitis y eccema; ayuda a regenerar heridas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1xiEClMmtSD62BOmfaUhotmy1oUerFExy"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "prensado-chia",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Chía",
+   "description": "Superalimento, la fuente vegetal más rica en Omega-3 (ALA). Mejora el perfil lipídico, protege el corazón, reduce inflamación crónica y calma pieles sensibles.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1xiEClMmtSD62BOmfaUhotmy1oUerFExy"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "prensado-coco",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Coco",
+   "description": "Estimula la función inmune, equilibra hormonas tiroideas, favorece la baja de peso y mejora la glicemia. Muy valorado para hidratar la piel y el cabello seco.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1dWcpiWAOxbGQTn5sndzX_Ka3V7rEuNQY"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-copaibo",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Copaibo",
+   "description": "Alivia el dolor, la inflamación y las infecciones de la piel y el sistema digestivo. Usado para psoriasis, heridas, úlceras, gastritis y reumatismo.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1dWcpiWAOxbGQTn5sndzX_Ka3V7rEuNQY"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-cusi",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Cusi (Babasú)",
+   "description": "Mayor elasticidad, fuerza, brillo y suavidad para el cabello. Previene puntas abiertas y mejora el cabello seco y dañado. Propiedades antiinflamatorias.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1hNC45zcLoEcrJom4Kozx10Z3f5glqw9h"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-jojoba",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Jojoba",
+   "description": "Penetra profundamente en la piel ofreciendo hidratación y suavidad. Antioxidante, previene el envejecimiento prematuro. Calma la piel seca e irritada.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1hNC45zcLoEcrJom4Kozx10Z3f5glqw9h"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-linaza",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Linaza (Lino)",
+   "description": "Disminuye el riesgo de enfermedades cardiovasculares y regula problemas intestinales. Antiinflamatorio, alivia síntomas del síndrome premenstrual. Excelente hidratante.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1JxH4KOYdckNgNJHNQq20AxJvAAsZSZH-"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-majo",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Majo (Batana)",
+   "description": "Nutre y fortalece el cabello y la piel, promueve el crecimiento capilar, reduce la rotura y mejora la hidratación gracias a su alto contenido de ácidos grasos.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1JxH4KOYdckNgNJHNQq20AxJvAAsZSZH-"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-mani",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Maní",
+   "description": "Reduce el colesterol malo (LDL) y aumenta el bueno (HDL), favoreciendo la salud cardiovascular. Propiedades antiinflamatorias e hidratantes para la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1OUNgHXIp0jWZ1pmhAslD-mmu_n-vXUnE"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-moringa",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Moringa",
+   "description": "Mejora la salud del corazón por su contenido de ácido oleico y reduce el colesterol. Apoya la salud digestiva, fortalece el sistema inmunológico.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1OUNgHXIp0jWZ1pmhAslD-mmu_n-vXUnE"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "prensado-mostaza",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Mostaza",
+   "description": "Mejora la salud cardiovascular por su contenido de omega-3, acción antiinflamatoria y antimicrobiana, alivia dolores musculares y articulares.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1Qoq4ShFBv_8JOJn8uPMXGsSRff8ppmXC"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "prensado-neem",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Neem",
+   "description": "Apoya el sistema inmunológico, reduce la inflamación y el dolor, mejora la digestión y combate infecciones incluyendo hongos y bacterias.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1Qoq4ShFBv_8JOJn8uPMXGsSRff8ppmXC"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "prensado-nuez",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Nuez",
+   "description": "Mejora la salud cardiovascular equilibrando los niveles de colesterol. Beneficioso para la piel, ayuda a tratar eczema y psoriasis por sus propiedades antiinflamatorias.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1kGr9EdCtwRcdSdW9iscV2hT8N-kgpVqq"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "prensado-pesoe",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Pesoé",
+   "description": "Propiedades antiinflamatorias, antibacterianas y antioxidantes. Analgésico local para problemas respiratorios como bronquitis y sinusitis. Cicatrizante.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1kGr9EdCtwRcdSdW9iscV2hT8N-kgpVqq"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "prensado-ricino",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Ricino",
+   "description": "Efecto laxante para el estreñimiento ocasional y antiinflamatorio para dolores musculares. Hidrata profundamente la piel, fortalece uñas, pestañas y cejas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1JpN3gTtIHc3JyKtsxT9mkiKYCKyAh3gE"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-sacha-inchi",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Sacha Inchi",
+   "description": "Alto contenido de ácidos grasos esenciales (omega-3, 6 y 9). Beneficioso para la salud cardiovascular, reduce inflamación y mejora la piel y el cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1JpN3gTtIHc3JyKtsxT9mkiKYCKyAh3gE"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-sesamo",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Sésamo (Ajonjolí)",
+   "description": "Excelente fuente de calcio, protege el corazón al reducir el colesterol, acción antiinflamatoria para dolores articulares. Hidratante y antioxidante para la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1bYOd3OzET2Z3iHoaTDSWRVeIMmd2Gz_D"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-zapallo",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Zapallo (Calabaza)",
+   "description": "Rico en vitamina E, K, zinc y ácidos grasos esenciales. Beneficios para la salud de la próstata, la vejiga y la salud cardiovascular.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1bYOd3OzET2Z3iHoaTDSWRVeIMmd2Gz_D"
+   ],
+   "variants": [
+    {
+     "label": "30ml a 1000ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-argan",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Argán",
+   "description": "Rico en vitamina E y ácidos grasos esenciales, propiedades hidratantes, nutritivas y regeneradoras. Combate el envejecimiento prematuro y suaviza la piel seca.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1ailQgyZ0zqW9qodh4aw7oXjMJExmWi-q"
+   ],
+   "variants": [
+    {
+     "label": "10ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-rosa-mosqueta",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Rosa Mosqueta",
+   "description": "Rico en ácidos grasos esenciales y vitaminas, propiedades regeneradoras y anti-envejecimiento. Reduce estrías, manchas, cicatrices y arrugas. Solo uso nocturno.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1ailQgyZ0zqW9qodh4aw7oXjMJExmWi-q"
+   ],
+   "variants": [
+    {
+     "label": "10ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-palta",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Palta",
+   "description": "Rico en omega 9 y vitaminas A, E, K y del grupo B. Propiedades antioxidantes, antiinflamatorias e hidratantes, beneficioso para corazón, vista, piel y cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1-hnOyPJFkjbav7jvU11uRn9llrft7JDV"
+   ],
+   "variants": [
+    {
+     "label": "10ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "20ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-pepita-de-uva",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Aceite de Pepita de Uva",
+   "description": "Alto contenido de antioxidantes y vitamina E. Hidrata y nutre la piel, mejora firmeza y elasticidad, reduce signos de envejecimiento y protege del daño solar.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1-hnOyPJFkjbav7jvU11uRn9llrft7JDV"
+   ],
+   "variants": [
+    {
+     "label": "20ml",
+     "price": "50Bs"
+    },
+    {
+     "label": "30ml",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-manteca-cacao",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Manteca de Cacao",
+   "description": "Propiedades hidratantes, antioxidantes y reparadoras. Protección contra el envejecimiento prematuro gracias a vitaminas A, C, E. Previene y atenúa estrías.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1xcSDdM_FPpt10qbQUlkWz_CKRiP_Z5Nv"
+   ],
+   "variants": [
+    {
+     "label": "50g a 1000g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-manteca-copoazu",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Manteca de Copoazú",
+   "description": "Hidratación profunda de la piel y el cabello, alta capacidad para retener agua. Excelente emoliente que suaviza y calma la piel seca o irritada.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1xcSDdM_FPpt10qbQUlkWz_CKRiP_Z5Nv"
+   ],
+   "variants": [
+    {
+     "label": "100g a 1000g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-manteca-karite",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Manteca de Karité",
+   "description": "Propiedades hidratantes, nutritivas y reparadoras. Rica en ácidos grasos y vitaminas A, E y F que suavizan la piel, reducen arrugas y calman irritación.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1F4Hiz4pZCiFPfOE9OO0WByGqzx6lo05r"
+   ],
+   "variants": [
+    {
+     "label": "50g a 1000g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "prensado-manteca-rosa-mosqueta",
+   "brand": "itenez",
+   "category": "Aceites Prensados en Frío",
+   "name": "Manteca de Rosa Mosqueta",
+   "description": "Producto regenerativo, hidratante y antioxidante. Rico en vitaminas A, C, E, repara la piel, reduce estrías, cicatrices y arrugas, y protege del daño solar.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1F4Hiz4pZCiFPfOE9OO0WByGqzx6lo05r"
+   ],
+   "variants": [
+    {
+     "label": "50g a 1000g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-balsamo-labial",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Bálsamo Labial",
+   "description": "Bálsamo labial 100% natural, libre de tóxicos. Nutre y repara la piel de los labios. Aroma menta y manzanilla.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/10yQ_fQXqwYCvYFSR780aRcu2z-0ZVBPv"
+   ],
+   "variants": [
+    {
+     "label": "10g",
+     "price": "25Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-gel-antiacne",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Gel Antiacné",
+   "description": "Gel con aloe vera ideal para reducir el acné y los puntos negros, reduce las cicatrices ayudando a mantener una piel clara y resplandeciente.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/10yQ_fQXqwYCvYFSR780aRcu2z-0ZVBPv"
+   ],
+   "variants": [
+    {
+     "label": "60ml",
+     "price": "45Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-pasta-dental",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Pasta Dental",
+   "description": "Pasta dental con carbón activado, para uso diario, dientes blancos. Previene caries, calma dolor de encías, elimina manchas y sarro, refresca el aliento.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/10yQ_fQXqwYCvYFSR780aRcu2z-0ZVBPv"
+   ],
+   "variants": [
+    {
+     "label": "60g",
+     "price": "40Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-tonico-capilar",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Tónico Capilar",
+   "description": "Tónico capilar fortalecedor con romero y ortiga. Acción anticaída, fortalece la fibra capilar, acelera el crecimiento. Evitar antes del sol.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1hmrL_2qgwZeIrLe1O0fgZjBDaZIPzma6"
+   ],
+   "variants": [
+    {
+     "label": "150ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-crema-piel-atopica",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Crema para Piel Atópica",
+   "description": "Excelente hidratante, repara los tejidos cutáneos, apto para niños de cualquier edad. En piel madura mejora arrugas, estrías y cicatrices.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1hmrL_2qgwZeIrLe1O0fgZjBDaZIPzma6"
+   ],
+   "variants": [
+    {
+     "label": "50g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-protector-solar",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Protector Solar Facial y Corporal",
+   "description": "Protege la piel de rayos UVA/UVB sin sensación grasosa, evita enrojecimiento y manchas, prolonga el bronceado e hidrata la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1hmrL_2qgwZeIrLe1O0fgZjBDaZIPzma6"
+   ],
+   "variants": [
+    {
+     "label": "60ml",
+     "price": "80Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-repelente-crema",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Repelente de Insectos en Crema",
+   "description": "Repelente natural en crema, con aceite de citronela, protege de una variedad de insectos. Apto para toda la familia.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1sCbLQcuzUbmKjqNjtd86Y1SmNWL9cHnP"
+   ],
+   "variants": [
+    {
+     "label": "50g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-spray-repelente",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Spray Repelente de Insectos",
+   "description": "Spray repelente natural que protege de una variedad de insectos, debe ser aplicado con frecuencia. Apto para toda la familia.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1sCbLQcuzUbmKjqNjtd86Y1SmNWL9cHnP"
+   ],
+   "variants": [
+    {
+     "label": "100ml",
+     "price": "35Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-agua-micelar",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Agua Micelar",
+   "description": "Limpia, tonifica, hidrata y refresca la piel sin generar irritaciones.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1ImY-X_3c5Eu2DHX-4IeGg6yss9bnGWuU"
+   ],
+   "variants": [
+    {
+     "label": "60ml",
+     "price": "25Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-shampoo-normal",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Shampoo Cabello Normal",
+   "description": "Shampoo artesanal con aceite de cusí, sésamo y nuez, sin sal. Previene la caída, mejora densidad, previene sequedad, hidrata, nutre y protege.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/15a7zgZ9gupxlwlRjShJMZKwgxkrkXJaS"
+   ],
+   "variants": [
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    },
+    {
+     "label": "1Lt",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-acondicionador-normal",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Acondicionador Cabello Normal",
+   "description": "Acondicionador artesanal con aceite de cusí, sésamo y nuez, sin sal. Restaura la hidratación y nutrición del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/15a7zgZ9gupxlwlRjShJMZKwgxkrkXJaS"
+   ],
+   "variants": [
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-shampoo-rubio",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Shampoo Cabello Rubio",
+   "description": "Shampoo artesanal con linaza, vinagre de manzana y aceite de manzanilla. Realza el brillo de rubios dorados, controla caída, estimula crecimiento.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1jqwdnYnI434K6Han_HH_TCCYK6OsLNT6"
+   ],
+   "variants": [
+    {
+     "label": "1Lt",
+     "price": "50Bs"
+    },
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-acondicionador-rubio",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Acondicionador Cabello Rubio",
+   "description": "Acondicionador artesanal con linaza, vinagre de manzana y aceite de manzanilla, sin sal. Restaura hidratación y nutrición del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1jqwdnYnI434K6Han_HH_TCCYK6OsLNT6"
+   ],
+   "variants": [
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-shampoo-anticaida",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Shampoo Cabello Anticaída - Anticaspa",
+   "description": "Shampoo artesanal con aceite de ricino, romero y cebolla. Elimina y previene la caspa, estimula el crecimiento capilar, evita la caída del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1cqnYoCv-ShQEVsH-AWM9Leg5RgoQdoU-"
+   ],
+   "variants": [
+    {
+     "label": "1Lt",
+     "price": "50Bs"
+    },
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-acondicionador-anticaida",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Acondicionador Cabello Anticaída - Anticaspa",
+   "description": "Acondicionador artesanal con romero, cebolla y aceite de ricino, sin sal. Restaura hidratación y nutrición del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1cqnYoCv-ShQEVsH-AWM9Leg5RgoQdoU-"
+   ],
+   "variants": [
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-shampoo-seco",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Shampoo Cabello Seco o Dañado",
+   "description": "Shampoo artesanal con zanahoria, aceite de palta y manteca de karité. Ayuda al crecimiento sano, restaura la barrera cutánea del cuero cabelludo.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1iSuo6qiZW5WqIY3uid1t9dt_cmrVG6Gp"
+   ],
+   "variants": [
+    {
+     "label": "1Lt",
+     "price": "50Bs"
+    },
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-acondicionador-seco",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Acondicionador Cabello Seco o Dañado",
+   "description": "Acondicionador artesanal con zanahoria, aceite de palta y manteca de karité, sin sal. Restaura hidratación y nutrición del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1iSuo6qiZW5WqIY3uid1t9dt_cmrVG6Gp"
+   ],
+   "variants": [
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-shampoo-graso",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Shampoo Cabello Graso",
+   "description": "Shampoo artesanal con coco, arcilla verde y aceite de moringa, sin sal. Elimina y previene caspa, limpia cuero cabelludo, evita la caída del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1YWtKrfLOVN6qRZGeZnN0EOev5yyhGQ41"
+   ],
+   "variants": [
+    {
+     "label": "1Lt",
+     "price": "50Bs"
+    },
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-acondicionador-graso",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Acondicionador Cabello Graso",
+   "description": "Acondicionador artesanal con coco, arcilla verde y aceite de moringa, sin sal. Restaura hidratación y nutrición del cabello.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1YWtKrfLOVN6qRZGeZnN0EOev5yyhGQ41"
+   ],
+   "variants": [
+    {
+     "label": "430ml",
+     "price": "30Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sn-shampoo-bebe",
+   "brand": "itenez",
+   "category": "Sentido Natural",
+   "name": "Shampoo para Bebé",
+   "description": "Shampoo artesanal con coco, aceite de manzanilla y extracto de manzanilla, sin sal. Deja el pelo limpio, nutrido y brillante, protege el pH natural de la piel del bebé.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1axTzi5RmGKgUTkVzkge4eaIiPuQRQ032"
+   ],
+   "variants": [
+    {
+     "label": "430ml",
+     "price": "35Bs"
+    },
+    {
+     "label": "1Lt",
+     "price": "55Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "vinagre-guineo",
+   "brand": "itenez",
+   "category": "Vinagres",
+   "name": "Vinagre de Guineo",
+   "description": "Mejora la digestión, previene la anemia por su contenido de hierro, y beneficia la salud cardiovascular. Antioxidante y con propiedades antimicrobianas.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17S9tJHkat4UVnPcbCZtJOASbVwJpOSoB"
+   ],
+   "variants": [
+    {
+     "label": "500ml - Lt",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "vinagre-manzana-verde",
+   "brand": "itenez",
+   "category": "Vinagres",
+   "name": "Vinagre de Manzana Verde",
+   "description": "Con madre; ayuda a controlar el azúcar en sangre, bajar de peso, mejorar la digestión y reducir colesterol y triglicéridos. Antimicrobiano natural.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17S9tJHkat4UVnPcbCZtJOASbVwJpOSoB"
+   ],
+   "variants": [
+    {
+     "label": "500ml - Lt",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "vinagre-manzana-perejil",
+   "brand": "itenez",
+   "category": "Vinagres",
+   "name": "Vinagre de Manzana y Perejil",
+   "description": "Potente desintoxicante y diurético que beneficia hígado y riñones, reduce cálculos renales. Fortalece el sistema inmunológico y ayuda a regular el azúcar en sangre.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17S9tJHkat4UVnPcbCZtJOASbVwJpOSoB"
+   ],
+   "variants": [
+    {
+     "label": "500ml - Lt",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "vinagre-sidra-manzana",
+   "brand": "itenez",
+   "category": "Vinagres",
+   "name": "Vinagre de Sidra de Manzana",
+   "description": "Propiedades antimicrobianas, antioxidantes y antiinflamatorias. Ayuda a la salud digestiva, control del azúcar en sangre y salud cardiovascular. Cuidado de la piel.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/17S9tJHkat4UVnPcbCZtJOASbVwJpOSoB"
+   ],
+   "variants": [
+    {
+     "label": "500ml - Lt",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-almendra-amazonica",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Almendra Amazónica",
+   "description": "Nutritiva (proteínas, grasas saludables, fibra, vitamina E), sin gluten y baja en carbohidratos, ideal para dietas keto. Se usa en repostería, panes y como espesante.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1J6giq_6sIuhtmftB26guZJx4uDYP0x6-"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "harina-chia",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Chía",
+   "description": "Superalimento rico en fibra, proteínas vegetales, omega-3 y antioxidantes. Se usa en repostería sin gluten, como espesante y sustituto de huevo.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1V05536Jr5paPYSMsamLrI3p_JULeaqg2"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "harina-coco",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Coco",
+   "description": "Sustituto sin gluten, bajo en carbohidratos y rico en fibra, proteínas y minerales. Se usa en repostería, como espesante en salsas y en batidos.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1SqifTpjrNUajc3VNuWkB4y0w850lR5oX"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-cusi",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Cusi",
+   "description": "Rica en almidón, fibra, hierro y minerales, con propiedades energéticas, antiinflamatorias y depurativas. Sustituye harinas refinadas en panes, galletas y postres.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1h6IkmzDW7sjumqScm9TaPUJbYaUg3Cn_"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-garbanzo",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Garbanzo",
+   "description": "Nutritiva, rica en proteínas vegetales, fibra y minerales, sin gluten, ideal para celíacos y veganos. Usada en rebozados, tortillas veganas, panes y exfoliantes faciales.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1cx84w2pbh8HA9Jl0daUXXNrtcxVU0pYe"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-linaza",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Linaza",
+   "description": "Superalimento rico en fibra, omega-3, proteínas y minerales, con propiedades digestivas, cardiovasculares y antiinflamatorias. Se usa en repostería y batidos.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1Q3Tz_hl-iScTZOpm9YP8V7txbcoXTMXN"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-mani",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Maní",
+   "description": "Nutritiva, rica en proteínas, fibra, vitaminas B y E y minerales, libre de gluten. Usada para espesar salsas, dar elasticidad a masas y en repostería y platos salados.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1Lc_mw_hYSYhDItruNXsB-VeoN72GhLzx"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-moringa",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Moringa",
+   "description": "Superalimento rico en antioxidantes, vitaminas A, C, E y minerales. Ayuda a controlar la glucosa, mejora salud ósea y digestiva, combate la anemia.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1O-82JGgKFci8gG84dSPJA8dVOspXSLmE"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "harina-mostaza",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Mostaza",
+   "description": "Polvo fino de semillas molidas, potente antioxidante, antiinflamatorio y antimicrobiano. Da sabor picante a salsas, aderezos y currys, ayuda a la digestión.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1nu5QCQKxo_DYXWN4Ws1mCIMKa3qHv4E8"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "harina-nuez",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Nuez",
+   "description": "Opción nutritiva sin gluten, rica en omega-3, fibra, proteínas, vitaminas y minerales, ideal para dietas keto. Se usa en panes, galletas, muffins y para enriquecer batidos.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/18rZmm9exRwuUMZQ04dvUL85aNNJLjF1S"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "harina-pepita-de-uva",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Pepita de Uva",
+   "description": "Superalimento rico en fibra y antioxidantes como el resveratrol, minerales y vitaminas. Protege contra el envejecimiento celular, mejora salud cardiovascular y digestión.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1FqpM4hPsZb3jJJ6Cq0zygL1GVsI2iHTZ"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-platano-verde",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Plátano Verde",
+   "description": "Rica en fibra, potasio, magnesio y almidón resistente, libre de gluten. Mejora la digestión, saciedad y controla el azúcar en sangre.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1B73JhygTED7kso7ov_04opgSH08rFRSN"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-sacha-inchi",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Sacha Inchi",
+   "description": "Superalimento rico en proteínas vegetales, omega 3, 6 y 9, fibra, magnesio y fósforo. Excelente suplemento para salud cardiovascular, muscular, cerebral y digestiva.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1dcm2pjShQRxi_KYV2dltmIWYoKrrcY3F"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-sesamo",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Sésamo",
+   "description": "Nutritiva, rica en proteínas, fibra, grasas saludables (omega 3 y 6), vitaminas y minerales. Excelente para salud ósea, cardiovascular, digestiva y hormonal.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1dkigRsHLKjn6fl4raHi1vqC6xbtVsmhL"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "harina-zapallo",
+   "brand": "itenez",
+   "category": "Harinas",
+   "name": "Harina de Zapallo",
+   "description": "Nutritiva, rica en vitaminas A, C, E, B, minerales, antioxidantes y fibra. Ayuda a la salud visual, ósea y muscular, útil para prevenir anemia y diabetes.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1sXCH5KWYznpZU9w5I2iUB2LH4BuljY-K"
+   ],
+   "variants": [
+    {
+     "label": "500g - Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": false,
+   "featured": false
+  },
+  {
+   "id": "sal-marina-albahaca",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Sal Marina Albahaca",
+   "description": "Rica en minerales como magnesio, potasio y calcio, beneficia la digestión, el sistema inmune y el equilibrio electrolítico. Esta variante está saborizada con albahaca.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1IeULAihAOOMdHQyCokaSGO0X-w4sauMG"
+   ],
+   "variants": [
+    {
+     "label": "250g - 500g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sal-marina-cebolla",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Sal Marina Cebolla",
+   "description": "Rica en minerales como magnesio, potasio y calcio, beneficia la digestión, el sistema inmune y el equilibrio electrolítico. Esta variante está saborizada con cebolla.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1IeULAihAOOMdHQyCokaSGO0X-w4sauMG"
+   ],
+   "variants": [
+    {
+     "label": "250g - 500g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sal-marina-curcuma",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Sal Marina Cúrcuma",
+   "description": "Rica en minerales como magnesio, potasio y calcio, beneficia la digestión, el sistema inmune y el equilibrio electrolítico. Esta variante está saborizada con cúrcuma.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1IeULAihAOOMdHQyCokaSGO0X-w4sauMG"
+   ],
+   "variants": [
+    {
+     "label": "250g - 500g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sal-marina-limon",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Sal Marina Limón",
+   "description": "Rica en minerales como magnesio, potasio y calcio, beneficia la digestión y el sistema inmune, ideal en baños relajantes. Esta variante está saborizada con limón.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1EvXEd_DQDd2BW2i2uVZUDfl6kZ5cgA2F"
+   ],
+   "variants": [
+    {
+     "label": "250g - 500g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sal-marina-vino-tinto",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Sal Marina Vino Tinto",
+   "description": "Rica en minerales como magnesio, potasio y calcio, beneficia la digestión y el sistema inmune. Esta variante está saborizada con vino tinto.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1EvXEd_DQDd2BW2i2uVZUDfl6kZ5cgA2F"
+   ],
+   "variants": [
+    {
+     "label": "250g - 500g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sal-marina-especias",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Sal Marina Especias",
+   "description": "Rica en minerales como magnesio, potasio y calcio, beneficia la digestión y el sistema inmune. Esta variante está saborizada con especias.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1EvXEd_DQDd2BW2i2uVZUDfl6kZ5cgA2F"
+   ],
+   "variants": [
+    {
+     "label": "250g - 500g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sal-marina-pura",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Sal Marina Pura",
+   "description": "Sal marina pura de origen orgánico, rica en minerales como magnesio, potasio y calcio, beneficia la digestión, el sistema inmune y el equilibrio electrolítico.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1J7LMrzaPrxU73f6p02RNBNxtU3Kb1cau"
+   ],
+   "variants": [
+    {
+     "label": "250g - 500g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "sal-rosada",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Sal Rosada",
+   "description": "Apreciada por su composición mineral (hierro, magnesio, calcio), se usa en cocina para potenciar sabores, en baños relajantes y en terapia respiratoria.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1J7LMrzaPrxU73f6p02RNBNxtU3Kb1cau"
+   ],
+   "variants": [
+    {
+     "label": "250g - 500g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "gelatina-pata-azucar",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Gelatina de Pata Selecta (Con Azúcar)",
+   "description": "Gelatina de pata marca Selecta, presentación con azúcar de 150g, para preparar en un litro de leche animal o vegetal.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1nu5QCQKxo_DYXWN4Ws1mCIMKa3qHv4E8"
+   ],
+   "variants": [
+    {
+     "label": "150g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "gelatina-pata-stevia",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Gelatina de Pata Selecta (Con Stevia)",
+   "description": "Gelatina de pata marca Selecta, endulzada con stevia, presentación de 25g, para preparar en un litro de leche animal o vegetal.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1nu5QCQKxo_DYXWN4Ws1mCIMKa3qHv4E8"
+   ],
+   "variants": [
+    {
+     "label": "25g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "chocolate-en-pasta",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Chocolate en Pasta",
+   "description": "Chocolate en pasta artesanal, marca Itonama, presentado en un paquete de peso aproximado de 120g.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1xNDGeo6HLsqcvt_i4emxVp7jXclO8XCn"
+   ],
+   "variants": [
+    {
+     "label": "Aprox. 120g",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "chibe",
+   "brand": "itenez",
+   "category": "Sales y Otros",
+   "name": "Chibé",
+   "description": "Chibé Iténez, harina de yuca tostada tradicional de la región, presentado en un paquete de 1 Kg.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "https://lh3.googleusercontent.com/d/1xNDGeo6HLsqcvt_i4emxVp7jXclO8XCn"
+   ],
+   "variants": [
+    {
+     "label": "1 Kg",
+     "price": "50Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "jabon-avena-miel",
+   "brand": "natumis",
+   "category": "Jabones",
+   "name": "Jabón de Avena y Miel",
+   "description": "Jabón artesanal con avena y miel. La avena exfolia con suavidad y la miel ayuda a mantener la piel suave e hidratada. Ideal para el uso diario en rostro y cuerpo.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "/productos/jabon-avena-miel.jpg"
+   ],
+   "variants": [
+    {
+     "label": "Unidad",
+     "price": "55Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "jabon-avena-miel-hexagonal",
+   "brand": "natumis",
+   "category": "Jabones",
+   "name": "Jabón de Avena y Miel Hexagonal",
+   "description": "Jabón artesanal de avena y miel en forma de panal. Limpia con suavidad y deja la piel tersa, con un aroma dulce y cálido. Una linda opción para regalar.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "/productos/jabon-avena-miel-hexagonal.jpg"
+   ],
+   "variants": [
+    {
+     "label": "Unidad",
+     "price": "55Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "jabon-ruda-romero-sal",
+   "brand": "natumis",
+   "category": "Jabones",
+   "name": "Jabón de Ruda, Romero y Sal",
+   "description": "Jabón artesanal con ruda, romero y sal. La sal exfolia la piel y el romero aporta un aroma herbal y fresco. Ideal para un baño que renueva y relaja.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "/productos/jabon-ruda-romero-sal.jpg"
+   ],
+   "variants": [
+    {
+     "label": "Unidad",
+     "price": "55Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  },
+  {
+   "id": "jabon-coco",
+   "brand": "natumis",
+   "category": "Jabones",
+   "name": "Jabón de Coco",
+   "description": "Jabón artesanal de coco, de espuma cremosa. Limpia suavemente y ayuda a dejar la piel fresca y humectada, con el aroma natural del coco.",
+   "benefits": [],
+   "usage": "",
+   "ingredients": "",
+   "images": [
+    "/productos/jabon-coco.jpg"
+   ],
+   "variants": [
+    {
+     "label": "Unidad",
+     "price": "55Bs"
+    }
+   ],
+   "available": true,
+   "featured": false
+  }
+ ]
+}
