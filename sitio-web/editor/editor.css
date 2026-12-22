@@ -177,3 +177,8 @@ select,input:not([type=checkbox]):not([type=file]):not([type=color]),textarea{fo
 }
 @media(max-width:480px){.two{grid-template-columns:1fr}.summary div{padding:10px 12px}.summary b{font-size:22px}.quick{flex-direction:column}.url-add{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Aviso de cambios hechos por otra persona */
+#notice { position: fixed; z-index: 1000; top: 12px; right: 12px; width: min(380px, calc(100vw - 24px)); max-height: 60vh; overflow: auto; padding: 16px; background: #fff8e6; border: 1px solid #e2b84a; border-radius: 14px; box-shadow: 0 12px 32px rgba(0, 0, 0, .18); color: #2b2b23; font-size: 14px; }
+#notice p { margin: 6px 0 0; }
+#notice button { margin-top: 12px; }

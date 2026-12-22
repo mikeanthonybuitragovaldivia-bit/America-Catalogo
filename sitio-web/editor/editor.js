@@ -68,6 +68,69 @@
     }, function () { throw new Error('Sin conexión. Revisa tu internet.'); });
   }
 
+  /* ---------- Cambios hechos desde otra sesión ---------- */
+  function names(list) {
+    var n = list.slice(0, 3).map(function (p) { return '"' + p.name + '"'; }).join(', ');
+    return list.length > 3 ? n + ' y ' + (list.length - 3) + ' más' : n;
+  }
+  function differences(a, b) {
+    function map(d) { var m = {}; d.products.forEach(function (p) { m[p.id] = p; }); return m; }
+    var before = map(a), after = map(b), out = [];
+    var added = b.products.filter(function (p) { return !before[p.id]; });
+    var removed = a.products.filter(function (p) { return !after[p.id]; });
+    var changed = b.products.filter(function (p) { return before[p.id] && JSON.stringify(before[p.id]) !== JSON.stringify(p); });
+    if (added.length) out.push('Agregó ' + names(added));
+    if (removed.length) out.push('Eliminó ' + names(removed));
+    if (changed.length) out.push('Modificó ' + names(changed));
+    if (JSON.stringify([a.brands, a.slides, a.settings]) !== JSON.stringify([b.brands, b.slides, b.settings])) out.push('Cambió marcas, categorías, portada o ajustes');
+    return out;
+  }
+  function notice(lines) {
+    var el = document.getElementById('notice');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'notice';
+      el.setAttribute('role', 'alert');
+      document.body.appendChild(el);
+    }
+    el.innerHTML = '<b>Otra persona hizo cambios</b>' + lines.map(function (l) { return '<p>' + esc(l) + '</p>'; }).join('') + '<button class="btn primary">Entendido</button>';
+    el.querySelector('button').onclick = function () { el.remove(); };
+  }
+  // Muestra la versión nueva sin perder lo que se está escribiendo en la pantalla.
+  function receive(d) {
+    if (!DATA || d.version <= DATA.version) return false;
+    var lines = differences(DATA, d);
+    var open = sheet && sheet.productId;
+    if (open) {
+      var mine = DATA.products.filter(function (p) { return p.id === open; })[0];
+      var theirs = d.products.filter(function (p) { return p.id === open; })[0];
+      if (!theirs) lines.unshift('Ojo: eliminó el producto que tienes abierto. No se podrá guardar.');
+      else if (JSON.stringify(mine) !== JSON.stringify(theirs)) lines.unshift('Ojo: modificó el producto que tienes abierto. Si guardas, queda tu versión.');
+    }
+    var a = document.activeElement;
+    var keep = a && a.tagName === 'INPUT' && root.contains(a) && a.type !== 'checkbox' && a.type !== 'file' ? { sel: a.id ? '#' + a.id : 'input[name="' + a.name + '"]', value: a.value } : null;
+    DATA = d;
+    render();
+    var again = keep && root.querySelector(keep.sel);
+    if (again) { again.value = keep.value; again.focus(); }
+    if (lines.length) notice(lines);
+    return true;
+  }
+  // Revisa la copia pública (no gasta del cupo limitado del almacén); solo si hay algo más nuevo pide la versión exacta.
+  var checking = false;
+  function check(direct) {
+    if (!DATA || !token || saving || checking || document.hidden) return;
+    checking = true;
+    (direct ? Promise.resolve({ version: Infinity }) : api('/api/catalog')).then(function (d) {
+      if (d.version > DATA.version) return api('/api/catalog?fresh=1').then(function (f) { if (!saving) receive(f); });
+    }).catch(function () {}).then(function () { checking = false; });
+  }
+  setInterval(check, 45000);
+  addEventListener('focus', function () { check(); });
+  document.addEventListener('visibilitychange', function () { check(); });
+  // Otra pestaña del mismo navegador: se sabe al instante.
+  addEventListener('storage', function (e) { if (e.key === 'cameEditorSaved') check(true); });
+
   // Aplica un cambio, lo publica y permite deshacerlo.
   var saving = false;
   function commit(change, message, undoable) {
@@ -80,8 +143,10 @@
       next.version = r.version;
       DATA = next;
       render();
+      localStorage.setItem('cameEditorSaved', String(r.version));
       toast(message, undoable === false ? {} : {
         undo: function () {
+          if (DATA.version !== r.version) return toast('Ya no se puede deshacer: hay cambios más recientes', { error: true });
           commit(function (d) {
             d.settings = before.settings; d.brands = before.brands; d.products = before.products; d.slides = before.slides;
           }, 'Cambio deshecho', false);
@@ -93,9 +158,8 @@
       if (e.status === 409) {
         // Los datos cambiaron en otro dispositivo: se traen solos, sin recargar la página.
         return api('/api/catalog?fresh=1').then(function (d) {
-          DATA = d;
-          render();
-          toast('Traje los últimos cambios. Vuelve a intentarlo.', { error: true });
+          receive(d);
+          toast('No se guardó todavía. Vuelve a intentarlo.', { error: true });
           return false;
         }).catch(function () { toast(e.message, { error: true }); return false; });
       }
@@ -419,12 +483,13 @@
             d.products.unshift(next);
           } else {
             var i = d.products.map(function (x) { return x.id; }).indexOf(p.id);
-            if (i < 0) return false;
+            if (i < 0) { toast('Otra persona eliminó este producto', { error: true }); return false; }
             d.products[i] = next;
           }
         }, isNew ? 'Producto publicado' : 'Cambios publicados');
       });
 
+    sheet.productId = p.id;
     photoPicker(form.querySelector('#photos'), p.images, true);
     function drawVariants() {
       form.querySelector('#variants').innerHTML = p.variants.map(function (v, i) {
@@ -455,9 +520,12 @@
     var form = openSheet('Editar categoría', '<section>' + field('Nombre', '<input name="name" required maxlength="50" value="' + esc(c.name) + '">') + '</section><section><h3>Foto de portada</h3><div id="photos"></div></section>', function (f) {
       var name = f.elements.name.value.trim();
       if (!name) return;
-      if (brandById(brandId).categories.some(function (x, i) { return i !== index && plain(x.name) === plain(name); })) { toast('Ya existe una categoría con ese nombre', { error: true }); return; }
+      if (((brandById(brandId) || {}).categories || []).some(function (x) { return x.name !== c.name && plain(x.name) === plain(name); })) { toast('Ya existe una categoría con ese nombre', { error: true }); return; }
       return commit(function (d) {
-        d.brands.filter(function (x) { return x.id === brandId; })[0].categories[index] = { name: name, image: images[0] || '' };
+        var list = (d.brands.filter(function (x) { return x.id === brandId; })[0] || { categories: [] }).categories;
+        var at = list.map(function (x) { return x.name; }).indexOf(c.name);
+        if (at < 0) { toast('Otra persona eliminó o renombró esta categoría', { error: true }); return false; }
+        list[at] = { name: name, image: images[0] || '' };
         d.products.forEach(function (p) { if (p.brand === brandId && p.category === c.name) p.category = name; });
         d.slides.forEach(function (s) { if (s.brand === brandId && s.category === c.name) s.category = name; });
       }, 'Categoría actualizada');
@@ -482,7 +550,12 @@
         var next = { id: b.id, name: name, fullName: el.fullName.value.trim() || name, tagline: el.tagline.value.trim(), icon: el.icon.value, color: el.color.value, logo: logo[0] || '', cover: cover[0] || '', categories: b.categories };
         return commit(function (d) {
           if (isNew) { next.id = unique(slug(name), d.brands.map(function (x) { return x.id; })); d.brands.push(next); }
-          else d.brands[d.brands.map(function (x) { return x.id; }).indexOf(b.id)] = next;
+          else {
+            var at = d.brands.map(function (x) { return x.id; }).indexOf(b.id);
+            if (at < 0) { toast('Otra persona eliminó esta marca', { error: true }); return false; }
+            next.categories = d.brands[at].categories; // conserva las categorías creadas mientras tanto
+            d.brands[at] = next;
+          }
         }, isNew ? 'Marca creada' : 'Marca actualizada');
       });
     photoPicker(form.querySelector('#cover'), cover, false);
@@ -493,6 +566,7 @@
     var isNew = index === undefined;
     var s = isNew ? { image: '', title: '', text: '', ctaText: 'Ver catálogo', brand: DATA.brands[0].id, category: '', link: '' } : clone(DATA.slides[index]);
     var images = s.image ? [s.image] : [];
+    var was = isNew ? '' : JSON.stringify(DATA.slides[index]);
     function catOptions(brandId) { var b = brandById(brandId) || DATA.brands[0]; return options(b.categories.map(function (c) { return [c.name, c.name]; }), s.category, 'Todo el catálogo'); }
     var form = openSheet(isNew ? 'Nueva diapositiva' : 'Editar diapositiva',
       '<section><h3>Imagen (mejor horizontal)</h3><div id="photos"></div></section><section>'
@@ -504,7 +578,12 @@
         var el = f.elements;
         if (!images.length) { toast('Agrega una imagen', { error: true }); return; }
         var next = { image: images[0], title: el.title.value.trim(), text: el.text.value.trim(), ctaText: el.ctaText.value.trim(), brand: el.brand.value, category: el.category.value, link: s.link };
-        return commit(function (d) { if (isNew) d.slides.push(next); else d.slides[index] = next; }, 'Portada actualizada');
+        return commit(function (d) {
+          if (isNew) { d.slides.push(next); return; }
+          var at = d.slides.map(function (x) { return JSON.stringify(x); }).indexOf(was);
+          if (at < 0) { toast('Otra persona cambió o eliminó esta diapositiva', { error: true }); return false; }
+          d.slides[at] = next;
+        }, 'Portada actualizada');
       });
     photoPicker(form.querySelector('#photos'), images, false);
     form.elements.brand.onchange = function () { s.category = ''; form.elements.category.innerHTML = catOptions(this.value); };
@@ -545,7 +624,12 @@
       var n = DATA.products.filter(function (p) { return p.brand === catBrand && p.category === name; }).length;
       if (n) return toast('"' + name + '" tiene ' + n + ' productos. Muévelos a otra categoría o elimínalos primero.', { error: true });
       ask('¿Eliminar la categoría?', '"' + name + '" no tiene productos.', 'Eliminar', function () {
-        commit(function (d) { d.brands.filter(function (x) { return x.id === catBrand; })[0].categories.splice(i, 1); }, 'Categoría eliminada');
+        commit(function (d) {
+          var list = d.brands.filter(function (x) { return x.id === catBrand; })[0].categories;
+          var at = list.map(function (x) { return x.name; }).indexOf(name);
+          if (at < 0 || d.products.some(function (p) { return p.brand === catBrand && p.category === name; })) { toast('Otra persona cambió esta categoría. Revisa la lista.', { error: true }); return false; }
+          list.splice(at, 1);
+        }, 'Categoría eliminada');
       });
     } else if (act === 'new-brand') brandForm();
     else if (act === 'edit-brand') brandForm(brandById(id));
@@ -559,9 +643,16 @@
     } else if (act === 'new-slide') slideForm();
     else if (act === 'edit-slide') slideForm(i);
     else if (act === 'slide-up' || act === 'slide-down') commit(function (d) { return move(d.slides, i, act === 'slide-up' ? -1 : 1); }, 'Orden actualizado');
-    else if (act === 'delete-slide') ask('¿Eliminar la diapositiva?', 'Dejará de rotar en el inicio.', 'Eliminar', function () {
-      commit(function (d) { d.slides.splice(i, 1); }, 'Diapositiva eliminada');
-    });
+    else if (act === 'delete-slide') {
+      var slide = JSON.stringify(DATA.slides[i]);
+      ask('¿Eliminar la diapositiva?', 'Dejará de rotar en el inicio.', 'Eliminar', function () {
+        commit(function (d) {
+          var at = d.slides.map(function (x) { return JSON.stringify(x); }).indexOf(slide);
+          if (at < 0) { toast('Otra persona ya cambió esta diapositiva', { error: true }); return false; }
+          d.slides.splice(at, 1);
+        }, 'Diapositiva eliminada');
+      });
+    }
     else if (act === 'export') {
       var a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify(DATA, null, 1)], { type: 'application/json' }));
