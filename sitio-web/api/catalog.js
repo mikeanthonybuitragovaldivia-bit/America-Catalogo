@@ -23,7 +23,7 @@ module.exports = async (req, res) => {
     if (req.method === 'GET') {
       // El editor pide siempre lo último (?fresh=1); la tienda usa una caché corta.
       res.setHeader('Cache-Control', req.query.fresh ? 'no-store' : 'public, max-age=0, s-maxage=20, stale-while-revalidate=60');
-      return res.status(200).json(await readCatalog());
+      return res.status(200).json(await readCatalog(!!req.query.fresh));
     }
     if (req.method === 'PUT') {
       if (!isAuthorized(req)) return res.status(401).json({ error: 'Inicia sesión otra vez' });
@@ -31,10 +31,10 @@ module.exports = async (req, res) => {
       const { catalog, baseVersion } = req.body || {};
       const problem = validate(catalog);
       if (problem) return res.status(400).json({ error: problem });
-      const current = await readCatalog();
+      const current = await readCatalog(true);
       if (current.version !== baseVersion) return res.status(409).json({ error: 'Otra persona o pestaña guardó antes. Recarga el editor.' });
       catalog.version = Math.max(Date.now(), current.version + 1);
-      await writeCatalog(catalog, current);
+      await writeCatalog(catalog);
       return res.status(200).json({ version: catalog.version });
     }
     res.setHeader('Allow', 'GET, PUT');

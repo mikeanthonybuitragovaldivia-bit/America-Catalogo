@@ -90,6 +90,15 @@
       return true;
     }).catch(function (e) {
       if (e.status === 401) { logout(); }
+      if (e.status === 409) {
+        // Los datos cambiaron en otro dispositivo: se traen solos, sin recargar la página.
+        return api('/api/catalog?fresh=1').then(function (d) {
+          DATA = d;
+          render();
+          toast('Traje los últimos cambios. Vuelve a intentarlo.', { error: true });
+          return false;
+        }).catch(function () { toast(e.message, { error: true }); return false; });
+      }
       toast(e.message, { error: true });
       return false;
     }).then(function (ok) {
